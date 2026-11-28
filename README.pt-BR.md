@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # ab-test-significance
 
@@ -18,6 +18,8 @@ localmente, só com a biblioteca padrão do Python.
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -110,6 +112,22 @@ aproximadamente normal). Com amostra muito pequena ou taxa de conversão
 muito próxima de 0% ou 100%, um teste exato (Fisher) é mais correto. Não
 corrige para múltiplas comparações (testar várias métricas ao mesmo tempo
 aumenta a chance de falso positivo) nem para "peeking".
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é taxa de conversão?](https://lucasferrazseo.com/glossario/taxa-de-conversao/) (verbete do glossário da Lucas Ferraz SEO): o que é taxa de conversão, como calcular por etapa do funil e qual faixa esperar por tipo de negócio.
+- [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (ferramenta on-line gratuita da Lucas Ferraz SEO): compara a conversão de duas versões no navegador e mostra se a diferença é significativa a 95%.
+- [Como medir a taxa de conversão do site da sua empresa](https://lucasferrazseo.com/blog/cro/taxa-de-conversao-do-site/) (artigo do blog da Lucas Ferraz SEO): como calcular a taxa de conversão do site somando formulário, WhatsApp e ligação por página de entrada.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): Relatório do GA4 com sessões e conversões vindas de assistentes de IA, pela origem real.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Encontra consultas do Google Search Console divididas entre duas ou mais URLs do site.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista conferida de ferramentas de SEO gratuitas e de código aberto por tarefa, com licença e limites.
 
 ## Como contribuir
 

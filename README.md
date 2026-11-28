@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # ab-test-significance
 
@@ -18,6 +18,8 @@ locally with the Python standard library only.
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -111,6 +113,22 @@ distribution). With a very small sample, or a conversion rate very close
 to 0% or 100%, an exact test (Fisher) is more accurate. It does not
 correct for multiple comparisons (testing several metrics at once raises
 the chance of a false positive) or for peeking.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é taxa de conversão?](https://lucasferrazseo.com/glossario/taxa-de-conversao/) (glossary entry, Lucas Ferraz SEO): what conversion rate is, how to calculate it by funnel stage and which range to expect by type of business.
+- [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (free online tool, Lucas Ferraz SEO): compares the conversion of two versions in the browser and shows whether the difference is significant at 95%.
+- [Como medir a taxa de conversão do site da sua empresa](https://lucasferrazseo.com/blog/cro/taxa-de-conversao-do-site/) (article on the Lucas Ferraz SEO blog): how to calculate a site's conversion rate by adding form, WhatsApp and phone contacts per landing page.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report): GA4 report of sessions and conversions from AI assistants, by real referrer.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Verified list of free and open source SEO tools by task, with license and limits.
 
 ## Contributing
 
