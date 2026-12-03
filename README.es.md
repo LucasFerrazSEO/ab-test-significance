@@ -14,8 +14,28 @@ estándar de Python.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Calculadora de significancia de pruebas A/B en línea de comandos (prueba z de dos proporciones) |
+| Para quién es | Quien prueba páginas de servicio con poco tráfico |
+| Problema que resuelve | Con unos pocos cientos de visitantes por variante, una diferencia de conversión que parece grande puede ser solo ruido estadístico |
+| Qué verifica | P-valor, intervalo de confianza de la diferencia, significancia al alfa elegido, muestra mínima por variante, advertencia de muestra insuficiente |
+| Entrada | Visitantes y conversiones de las variantes de control y de prueba, nivel de significancia opcional (`--alfa`) |
+| Salida | Informe en la terminal |
+| Requisitos | Python 3.9+, solo biblioteca estándar (sin `scipy`) |
+| Dónde se ejecuta | Localmente |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | La prueba z es una aproximación normal y no corrige las comparaciones múltiples ni la revisión repetida del resultado |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versión en línea | [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (en portugués de Brasil) |
+| Cómo citar | Cite this repository (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Instalación](#instalación)
 - [Uso](#uso)
