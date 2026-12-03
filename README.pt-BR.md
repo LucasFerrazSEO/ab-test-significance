@@ -11,6 +11,8 @@ insuficiente. É pensada para quem testa página de serviço com tráfego
 baixo, onde "deu 3 conversões a mais" não quer dizer nada sozinho. Roda
 localmente, só com a biblioteca padrão do Python.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

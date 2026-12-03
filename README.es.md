@@ -12,6 +12,8 @@ prueba páginas de servicio con poco tráfico, donde "3 conversiones más" no
 significa nada por sí solo. Se ejecuta localmente y usa solo la biblioteca
 estándar de Python.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)
