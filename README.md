@@ -11,6 +11,8 @@ the sample is too small. It is built for people testing service pages with
 low traffic, where "3 more conversions" means nothing on its own. It runs
 locally with the Python standard library only.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)

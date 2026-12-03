@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "ab-test-significance"
+abstract: "A/B test significance calculator in Python: two-proportion z-test with p-value, confidence interval and a small-sample warning, built for low-traffic pages. Standard library only. MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/ab-test-significance"
+url: "https://lucasferrazseo.com/glossario/taxa-de-conversao/"
+keywords:
+  - ab-testing
+  - cli
+  - conversion-rate-optimization
+  - cro
+  - experimentation
+  - python
+  - statistical-significance
+  - statistics
+  - z-test
