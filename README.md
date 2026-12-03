@@ -13,8 +13,28 @@ locally with the Python standard library only.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line A/B test significance calculator (two-proportion z-test) |
+| Who it is for | People testing service pages with low traffic |
+| Problem it solves | With a few hundred visitors per variant, a conversion difference that looks large can be only statistical noise |
+| What it checks | P-value, confidence interval of the difference, significance at the chosen alpha, minimum sample per variant, small sample warning |
+| Input | Visitors and conversions of the control and test variants, optional significance level (`--alfa`) |
+| Output | Terminal report |
+| Requirements | Python 3.9+, standard library only (no `scipy`) |
+| Runs on | Locally |
+| Report language | Brazilian Portuguese |
+| Limitations | The z-test is a normal approximation and does not correct for multiple comparisons or for peeking |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Online version | [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (in Brazilian Portuguese) |
+| How to cite | Cite this repository (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [Installation](#installation)
 - [Usage](#usage)
