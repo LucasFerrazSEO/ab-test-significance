@@ -11,7 +11,7 @@ the sample is too small. It is built for people testing service pages with
 low traffic, where "3 more conversions" means nothing on its own. It runs
 locally with the Python standard library only.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -28,7 +28,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Report language | Brazilian Portuguese |
 | Limitations | The z-test is a normal approximation and does not correct for multiple comparisons or for peeking |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | Online version | [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (in Brazilian Portuguese) |
 | How to cite | Cite this repository (`CITATION.cff`) |
 
@@ -138,11 +138,9 @@ the chance of a false positive) or for peeking.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é taxa de conversão?](https://lucasferrazseo.com/glossario/taxa-de-conversao/) (glossary entry, Lucas Ferraz SEO): what conversion rate is, how to calculate it by funnel stage and which range to expect by type of business.
 - [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (free online tool, Lucas Ferraz SEO): compares the conversion of two versions in the browser and shows whether the difference is significant at 95%.
-- [Como medir a taxa de conversão do site da sua empresa](https://lucasferrazseo.com/blog/cro/taxa-de-conversao-do-site/) (article on the Lucas Ferraz SEO blog): how to calculate a site's conversion rate by adding form, WhatsApp and phone contacts per landing page.
 
 ## Related repositories
 

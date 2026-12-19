@@ -11,7 +11,7 @@ insuficiente. É pensada para quem testa página de serviço com tráfego
 baixo, onde "deu 3 conversões a mais" não quer dizer nada sozinho. Roda
 localmente, só com a biblioteca padrão do Python.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | O teste z é uma aproximação normal e não corrige para múltiplas comparações nem para checagem repetida do resultado |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Versão online | [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) |
 | Como citar | Cite this repository (`CITATION.cff`) |
 
@@ -137,11 +137,9 @@ aumenta a chance de falso positivo) nem para "peeking".
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é taxa de conversão?](https://lucasferrazseo.com/glossario/taxa-de-conversao/) (verbete do glossário da Lucas Ferraz SEO): o que é taxa de conversão, como calcular por etapa do funil e qual faixa esperar por tipo de negócio.
 - [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (ferramenta on-line gratuita da Lucas Ferraz SEO): compara a conversão de duas versões no navegador e mostra se a diferença é significativa a 95%.
-- [Como medir a taxa de conversão do site da sua empresa](https://lucasferrazseo.com/blog/cro/taxa-de-conversao-do-site/) (artigo do blog da Lucas Ferraz SEO): como calcular a taxa de conversão do site somando formulário, WhatsApp e ligação por página de entrada.
 
 ## Repositórios relacionados
 

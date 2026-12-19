@@ -12,7 +12,7 @@ prueba páginas de servicio con poco tráfico, donde "3 conversiones más" no
 significa nada por sí solo. Se ejecuta localmente y usa solo la biblioteca
 estándar de Python.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -29,7 +29,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Idioma del informe | Portugués de Brasil |
 | Limitaciones | La prueba z es una aproximación normal y no corrige las comparaciones múltiples ni la revisión repetida del resultado |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Versión en línea | [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (en portugués de Brasil) |
 | Cómo citar | Cite this repository (`CITATION.cff`) |
 
@@ -139,11 +139,9 @@ aumenta la probabilidad de un falso positivo) ni el peeking.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é taxa de conversão?](https://lucasferrazseo.com/glossario/taxa-de-conversao/) (entrada del glosario de Lucas Ferraz SEO): qué es la tasa de conversión, cómo calcularla por etapa del embudo y qué rango esperar por tipo de negocio.
 - [Calculadora de teste AB](https://lucasferrazseo.com/ferramentas/calculadora-de-teste-ab/) (herramienta en línea gratuita de Lucas Ferraz SEO): compara la conversión de dos versiones en el navegador y muestra si la diferencia es significativa al 95%.
-- [Como medir a taxa de conversão do site da sua empresa](https://lucasferrazseo.com/blog/cro/taxa-de-conversao-do-site/) (artículo del blog de Lucas Ferraz SEO): cómo calcular la tasa de conversión del sitio sumando formulario, WhatsApp y llamadas por página de entrada.
 
 ## Repositorios relacionados
 
